@@ -1,0 +1,8 @@
+# /root/autodl-tmp/transformer-assignment/requirements.txt
+torch>=1.13.0
+transformers>=4.30.0
+datasets>=2.12.0
+tokenizers>=0.13.0
+tqdm>=4.65.0
+matplotlib>=3.7.0
+numpy>=1.24.0
